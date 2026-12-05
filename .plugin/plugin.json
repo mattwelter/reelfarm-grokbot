@@ -9,7 +9,7 @@
     "url": "https://reel.farm"
   },
   "homepage": "https://reel.farm/agent",
-  "repository": "https://github.com/reelfarm/reelfarm-plugin",
+  "repository": "https://github.com/mattwelter/reelfarm-grokbot",
   "license": "MIT",
   "keywords": [
     "reelfarm",
