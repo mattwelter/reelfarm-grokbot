@@ -1,0 +1,25 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "reelfarm",
+  "version": "1.0.0",
+  "description": "Create TikTok slideshows and Instagram carousels from a link, a topic or your own copy.",
+  "author": {
+    "name": "ReelFarm",
+    "email": "matt@reel.farm",
+    "url": "https://reel.farm"
+  },
+  "homepage": "https://reel.farm/agent",
+  "repository": "https://github.com/reelfarm/reelfarm-plugin",
+  "license": "MIT",
+  "keywords": [
+    "reelfarm",
+    "tiktok",
+    "instagram",
+    "carousel",
+    "slideshow",
+    "social media",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}

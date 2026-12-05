@@ -1,0 +1,27 @@
+{
+  "name": "reelfarm",
+  "displayName": "ReelFarm",
+  "version": "1.0.0",
+  "description": "Create TikTok slideshows and Instagram carousels from a link, a topic or your own copy.",
+  "author": {
+    "name": "ReelFarm",
+    "email": "matt@reel.farm",
+    "url": "https://reel.farm"
+  },
+  "homepage": "https://reel.farm/agent",
+  "repository": "https://github.com/reelfarm/reelfarm-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "grok",
+    "plugin",
+    "reelfarm",
+    "tiktok",
+    "instagram",
+    "carousel",
+    "slideshow",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json",
+  "skills": "./skills/"
+}
